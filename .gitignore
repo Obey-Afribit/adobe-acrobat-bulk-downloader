@@ -1,0 +1,88 @@
+# =========================================================
+# CRITICAL: never commit real input data or downloads
+# =========================================================
+links.txt
+links_*.txt
+!links.example.txt
+
+# Downloaded files (could be sensitive)
+images/
+images_*/
+downloads/
+
+# Playwright persistent browser profile (contains session cookies!)
+adobe_profile/
+*_profile/
+
+# Failed-link logs (may contain shareable URLs)
+failed.txt
+
+# =========================================================
+# Python
+# =========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =========================================================
+# Virtual environments
+# =========================================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================================================
+# Environment variables / secrets
+# =========================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# =========================================================
+# IDEs
+# =========================================================
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# =========================================================
+# Logs
+# =========================================================
+*.log
+logs/
+
+# =========================================================
+# Testing
+# =========================================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/

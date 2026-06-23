@@ -1,0 +1,9 @@
+# Sample input for download_adobe_images.py
+# Format: ORIGINAL_FILENAME|ADOBE_SHARE_URL
+# - Lines starting with # are ignored
+# - Blank lines are ignored
+# - Copy this file to "links.txt" and replace with your real URLs
+
+photo_001.jpg|https://acrobat.adobe.com/id/urn:aaid:sc:EU:00000000-0000-0000-0000-000000000001
+photo_002.jpg|https://acrobat.adobe.com/id/urn:aaid:sc:EU:00000000-0000-0000-0000-000000000002
+report_Q3.pdf|https://acrobat.adobe.com/id/urn:aaid:sc:EU:00000000-0000-0000-0000-000000000003
